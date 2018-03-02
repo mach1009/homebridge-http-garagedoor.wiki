@@ -23,7 +23,8 @@ This is the best way to test the function, before acting with real devices.
 Result see page source text. Search for the name of the variables. The values in the ise_id fields are needed.
 
 5. Update the homebridge config.json in this way:
-`    "accessories": [
+```
+    "accessories": [
         {
             "accessory": "Http-GarageDoor",
             "name": "Garagentor",
@@ -59,7 +60,7 @@ Result see page source text. Search for the name of the variables. The values in
             ]
         }
     ]
-`
+```
 
 6. Restart Homebridge and try it out. The CCU variables will be changed by the Home App. By changing the target variable in the CCU, the state in the Home App will follow.
 
