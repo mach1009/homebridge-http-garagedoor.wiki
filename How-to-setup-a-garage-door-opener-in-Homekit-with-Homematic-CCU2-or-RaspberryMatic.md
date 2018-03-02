@@ -11,8 +11,8 @@ Values = `Open;Closed;Opening;Closing;Stopped`
 This should be a boolean value (logic value). E.g. "GarageDoor_Target".
 True = `Closed`
 False = `Open`
-[[images/HM_sys_variables.png|System variables]]
+[[pictures/HM_sys_variables.png|System variables]]
 3. Create a Homematic program which simulates opening and closing the garagedoor by changing the target variable.
-[[images/HM_program.png|Program]]
+[[pictures/HM_program.png|Program]]
 
 
